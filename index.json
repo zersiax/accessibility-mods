@@ -1,0 +1,99 @@
+{
+  "pluginId": "zersiax",
+  "repoVersion": "1",
+  "generatedAt": "2026-12-11T22:01:55.2210808Z",
+  "games": [
+    {
+      "gameId": "yugioh-duel-links",
+      "displayName": "Yu-Gi-Oh! Duel Links",
+      "modName": "DuelLinksAccess",
+      "description": "Screen reader accessibility for the Steam version of Yu-Gi-Oh! Duel Links, through NVDA and other screen readers. Covers duels against the AI and in PvP, duel announcements and field navigation, the home map and worlds, missions, shops and pack opening, the deck editor, Card Trader, Duel Studio, the Gate, PvP Arena and Duel Trials. Press F1 in the game to hear the controls. After the game updates, launch it once so MelonLoader regenerates its assemblies.",
+      "steamAppId": "601510",
+      "linuxSteamAppId": null,
+      "exeName": "dlpc.exe",
+      "linuxExeName": null,
+      "probeRules": [
+        {
+          "type": "fileExists",
+          "relativePath": "dlpc.exe"
+        },
+        {
+          "type": "folderExists",
+          "relativePath": "dlpc_Data"
+        }
+      ],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [
+        {
+          "id": "melonloader",
+          "type": "framework",
+          "targetPlatforms": [
+            "windows"
+          ],
+          "minVersion": "0.7.3",
+          "check": {
+            "registryKey": null,
+            "registryValue": null,
+            "registryHive": null,
+            "registryView": null,
+            "filePath": "version.dll"
+          },
+          "fix": {
+            "downloadUrl": "https://github.com/LavaGang/MelonLoader/releases/download/v0.7.3/MelonLoader.x64.zip",
+            "bundledPath": null,
+            "autoInstall": {
+              "kind": "extractZip",
+              "targetDir": ".",
+              "blocklist": [],
+              "sha256": "5b2b2f3d1cd42b59ec886c5bdc2663edae87a0097a4f4a8f58c0965a99dda416"
+            },
+            "xlm": null
+          },
+          "required": true,
+          "isGameInstaller": false,
+          "versionDiscovery": null
+        }
+      ],
+      "tags": [
+        "screen-reader",
+        "multiplayer"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    }
+  ],
+  "releasesByGameId": {
+    "yugioh-duel-links": [
+      {
+        "gameId": "yugioh-duel-links",
+        "pluginId": "zersiax",
+        "version": "1.4.3",
+        "channel": "stable",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/zersiax/DuelLinksAccess/releases/download/v1.4.3/DuelLinksAccess-v1.4.3-amm.zip",
+        "sha256": "499eec9d039caa2e65a9967c3e5f0185abbc3464bdca5720e9d2a81f5026a8cc",
+        "changelogUrl": "https://github.com/zersiax/DuelLinksAccess/releases/tag/v1.4.3",
+        "notes": null,
+        "compatibility": null,
+        "patreon": null
+      }
+    ]
+  },
+  "author": {
+    "displayName": "Zersiax",
+    "bio": "Screen reader accessibility mods for mainstream games, starting with DuelLinksAccess for Yu-Gi-Oh! Duel Links.",
+    "websiteUrl": null,
+    "discordUrl": null,
+    "patreonUrl": null,
+    "gitHubUrl": "https://github.com/zersiax",
+    "donationUrl": null
+  },
+  "dependencyPresets": []
+}
