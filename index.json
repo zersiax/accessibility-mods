@@ -95,5 +95,6 @@
     "gitHubUrl": "https://github.com/zersiax",
     "donationUrl": null
   },
-  "dependencyPresets": []
+  "dependencyPresets": [],
+  "patronBuildsVerification": "amm-8142a23707ebbc26f3518b6b47ff88f0"
 }
