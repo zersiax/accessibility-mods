@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-11T22:01:55.2210808Z",
+  "generatedAt": "2026-12-12T16:51:03.7562611Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -66,6 +66,28 @@
       "defaultPreInstall": null,
       "defaultPostInstall": null,
       "defaultPostUninstall": null
+    },
+    {
+      "gameId": "fire-emblem-fortunes-weave",
+      "displayName": "Fire Emblem: Fortune\u0027s Weave",
+      "modName": "FortunesWeaveAccess",
+      "description": "Speech and braille support for the Windows recompilation. Select the folder containing fefw-launcher.exe. After installation, run FortunesWeaveSetup/Setup.cmd with your decrypted game dump for update 131072. Start fefw.exe for subsequent play.",
+      "steamAppId": null,
+      "linuxSteamAppId": null,
+      "exeName": "fefw-launcher.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
     }
   ],
   "releasesByGameId": {
@@ -84,6 +106,33 @@
         "compatibility": null,
         "patreon": null
       }
+    ],
+    "fire-emblem-fortunes-weave": [
+      {
+        "gameId": "fire-emblem-fortunes-weave",
+        "pluginId": "zersiax",
+        "version": "0.1.0",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": null,
+        "sha256": "0e8dc90d2d5bb3b8046df6436f7c7d0728094a6bdd0ca3de3021b873f94c22b1",
+        "changelogUrl": null,
+        "notes": "Initial Windows tester build. Run FortunesWeaveSetup/Setup.cmd after installation and supply your own decrypted game dump for update 131072. Setup downloads the latest Windows port, builds the mod and launches the game. Start your screen reader before setup finishes.",
+        "compatibility": null,
+        "patreon": {
+          "campaignId": "15756779",
+          "tierIds": [
+            "28211567",
+            "28211588",
+            "28211607",
+            "28211634"
+          ],
+          "postId": null,
+          "attachmentFileName": null,
+          "serverUrl": "https://downloads.accessibilitymods.com/patron/72a59fad4426268ee9eb0acc711e7320"
+        }
+      }
     ]
   },
   "author": {
@@ -95,6 +144,5 @@
     "gitHubUrl": "https://github.com/zersiax",
     "donationUrl": null
   },
-  "dependencyPresets": [],
-  "patronBuildsVerification": "amm-8142a23707ebbc26f3518b6b47ff88f0"
+  "dependencyPresets": []
 }
