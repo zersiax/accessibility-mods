@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-12T16:51:03.7562611Z",
+  "generatedAt": "2026-12-14T01:24:37.1821919Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -88,6 +88,49 @@
       "defaultPreInstall": null,
       "defaultPostInstall": null,
       "defaultPostUninstall": null
+    },
+    {
+      "gameId": "cult-of-the-lamb",
+      "displayName": "Cult of the Lamb",
+      "modName": "CultAccess",
+      "description": "Screen reader accessibility for Cult of the Lamb on Windows, through NVDA, JAWS and most other screen readers, with braille. Menus, dialogue, your cult and its followers, building, walking directions with autowalk, combat sounds, fishing and the other minigames all talk, and the Woolhaven DLC is covered too, though not yet tested. BepInEx for Cult of the Lamb is installed for you if the game doesn\u0027t have it yet. Press F1 in the game to hear the controls; README.md in the mod\u0027s folder is the full manual.",
+      "steamAppId": "1313140",
+      "linuxSteamAppId": null,
+      "exeName": "Cult Of The Lamb.exe",
+      "linuxExeName": null,
+      "probeRules": [
+        {
+          "type": "fileExists",
+          "relativePath": "Cult Of The Lamb.exe"
+        },
+        {
+          "type": "folderExists",
+          "relativePath": "Cult Of The Lamb_Data"
+        }
+      ],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": {
+        "executable": "files/BepInEx/plugins/CultAccess/install-bepinex.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Installs BepInEx for Cult of the Lamb (BepInExPack_CultOfTheLamb 5.4.2101, from Thunderstore) if the game does not have it yet. If the right BepInEx is already there, it changes nothing.",
+        "why": "CultAccess needs the Cult of the Lamb build of BepInEx; with the generic BepInEx it loads but stays silent. That pack keeps its files in a subfolder of its zip, which the manager\u0027s own BepInEx install cannot unpack. The download is checked against a fixed SHA-256 before anything is changed.",
+        "modifies": "In the game folder: winhttp.dll, doorstop_config.ini, .doorstop_version, doorstop_libs, run_bepinex.sh, BepInEx\\core and BepInEx\\config\\BepInEx.cfg. An existing BepInEx is moved aside first and put back if the install fails. BepInEx\\plugins and other mods are not touched.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": true
+      },
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
     }
   ],
   "releasesByGameId": {
@@ -132,6 +175,22 @@
           "attachmentFileName": null,
           "serverUrl": "https://downloads.accessibilitymods.com/patron/72a59fad4426268ee9eb0acc711e7320"
         }
+      }
+    ],
+    "cult-of-the-lamb": [
+      {
+        "gameId": "cult-of-the-lamb",
+        "pluginId": "zersiax",
+        "version": "0.3.2",
+        "channel": "stable",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/zersiax/cultaccess/releases/download/v0.3.2/CultAccess-v0.3.2-amm.zip",
+        "sha256": "6c3c82b494d24ee21bdadbf43ff06cffb4316e0d3e42ad59daa567536576dbde",
+        "changelogUrl": "https://github.com/zersiax/cultaccess/releases/tag/v0.3.2",
+        "notes": "Screen reader accessibility for Cult of the Lamb: followers described as they go about their day, fishing, Woolhaven and Flockade, other mods\u0027 settings, and speech through Prism for most screen readers. Installs BepInEx for Cult of the Lamb if the game doesn\u0027t have it. Full notes: https://github.com/zersiax/cultaccess/releases/tag/v0.3.2",
+        "compatibility": null,
+        "patreon": null
       }
     ]
   },
