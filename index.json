@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-14T01:24:37.1821919Z",
+  "generatedAt": "2026-12-14T02:12:41.0698737Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -186,7 +186,7 @@
         "targetPlatform": null,
         "linuxPackage": null,
         "packageUrl": "https://github.com/zersiax/cultaccess/releases/download/v0.3.2/CultAccess-v0.3.2-amm.zip",
-        "sha256": "6c3c82b494d24ee21bdadbf43ff06cffb4316e0d3e42ad59daa567536576dbde",
+        "sha256": "7140c32acd8318d92b027116387031e366ef013e9cfc0bbc4217fdf40985f132",
         "changelogUrl": "https://github.com/zersiax/cultaccess/releases/tag/v0.3.2",
         "notes": "Screen reader accessibility for Cult of the Lamb: followers described as they go about their day, fishing, Woolhaven and Flockade, other mods\u0027 settings, and speech through Prism for most screen readers. Installs BepInEx for Cult of the Lamb if the game doesn\u0027t have it. Full notes: https://github.com/zersiax/cultaccess/releases/tag/v0.3.2",
         "compatibility": null,
