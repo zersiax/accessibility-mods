@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-14T14:59:24.2685709Z",
+  "generatedAt": "2026-12-16T01:34:17.8950156Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -131,6 +131,79 @@
       },
       "defaultPostInstall": null,
       "defaultPostUninstall": null
+    },
+    {
+      "gameId": "monster-hunter-wilds",
+      "displayName": "Monster Hunter Wilds",
+      "modName": "MHWildsAccess",
+      "description": "Early test version. Screen reader accessibility for Monster Hunter Wilds on Windows (Steam), developed and tested with NVDA. Speaks menus and screens, helps you find your way with a locator, and turns what happens in a hunt into speech and sound: your health, where the monster is and what it is doing, your hits and your aim. REFramework and the .NET 10 runtime are installed for you if they are missing. The first start afterwards takes several minutes and Windows may say the game is not responding: wait until you hear \u0022MHWildsAccess loaded\u0022. Press Backslash in the game for the mod settings. The full manual is README.md in reframework\\plugins\\managed\\MHWildsAccess in the game folder.",
+      "steamAppId": "2246340",
+      "linuxSteamAppId": null,
+      "exeName": "MonsterHunterWilds.exe",
+      "linuxExeName": null,
+      "probeRules": [
+        {
+          "type": "fileExists",
+          "relativePath": "MonsterHunterWilds.exe"
+        }
+      ],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [
+        {
+          "id": "dotnet-10-runtime-x64",
+          "type": "system",
+          "targetPlatforms": [
+            "windows"
+          ],
+          "minVersion": "10.0.0",
+          "check": {
+            "registryKey": null,
+            "registryValue": null,
+            "registryHive": null,
+            "registryView": null,
+            "filePath": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App"
+          },
+          "fix": {
+            "downloadUrl": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-win-x64.exe",
+            "bundledPath": null,
+            "autoInstall": {
+              "kind": "runInstaller",
+              "args": [
+                "/install",
+                "/quiet",
+                "/norestart"
+              ],
+              "needsAdmin": true,
+              "sha256": "259da996c3c0a53e785602978964f4ded48eda3e108cef27b3b0c0d8d74befa1"
+            },
+            "xlm": null
+          },
+          "required": true,
+          "isGameInstaller": false,
+          "versionDiscovery": null
+        }
+      ],
+      "tags": [
+        "screen-reader"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": {
+        "executable": "files/reframework/plugins/managed/MHWildsAccess/install-reframework.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Installs the mod loader REFramework (nightly build 01433 with C# plugin support, from its official GitHub release) if the game does not have exactly that build. If it is already there, nothing is changed.",
+        "why": "MHWildsAccess needs the exact REFramework build it was tested with. The manager\u0027s own loader install only checks whether a file exists, so it would accept a different build. The downloads are checked against fixed SHA-256 values before anything is changed.",
+        "modifies": "In the game folder: dinput8.dll, reframework_revision.txt and REFramework\u0027s files in the reframework folder. A different dinput8.dll is kept as dinput8.dll.mhwildsaccess-backup. If copying fails, the previous files are put back. Other mods\u0027 files are not removed. REFramework stays installed if you uninstall MHWildsAccess.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": true
+      },
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
     }
   ],
   "releasesByGameId": {
@@ -191,6 +264,33 @@
         "notes": "Screen reader accessibility for Cult of the Lamb: followers described as they go about their day, fishing, Woolhaven and Flockade, other mods\u0027 settings, and speech through Prism for most screen readers. Installs BepInEx for Cult of the Lamb if the game doesn\u0027t have it. Full notes: https://github.com/zersiax/cultaccess/releases/tag/v0.3.2",
         "compatibility": null,
         "patreon": null
+      }
+    ],
+    "monster-hunter-wilds": [
+      {
+        "gameId": "monster-hunter-wilds",
+        "pluginId": "zersiax",
+        "version": "0.1.0",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": null,
+        "sha256": "f6a1019b393c6a7df72a9324ab5327f70f3315f8991bcbf540a63dcb52fa3b36",
+        "changelogUrl": null,
+        "notes": "Early test version. The newest additions (controller shortcuts, hiding controller buttons from the game while a shortcut is held, and Slinger target guidance) have not been tested in the game yet. After installing, the first start takes several minutes: wait until you hear \u0022MHWildsAccess loaded\u0022. The manual is README.md in reframework\\plugins\\managed\\MHWildsAccess in the game folder. When you report a problem, include re2_framework_log.txt from the game folder.",
+        "compatibility": null,
+        "patreon": {
+          "campaignId": "15756779",
+          "tierIds": [
+            "28211567",
+            "28211588",
+            "28211607",
+            "28211634"
+          ],
+          "postId": null,
+          "attachmentFileName": null,
+          "serverUrl": "https://downloads.accessibilitymods.com/patron/3d79931b68de4cadc8444cdacc7f0c9e"
+        }
       }
     ]
   },
