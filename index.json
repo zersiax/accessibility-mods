@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-16T01:34:17.8950156Z",
+  "generatedAt": "2026-12-17T00:31:20.0600945Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -290,6 +290,31 @@
           "postId": null,
           "attachmentFileName": null,
           "serverUrl": "https://downloads.accessibilitymods.com/patron/3d79931b68de4cadc8444cdacc7f0c9e"
+        }
+      },
+      {
+        "gameId": "monster-hunter-wilds",
+        "pluginId": "zersiax",
+        "version": "0.1.1",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": null,
+        "sha256": "7191939590cb3b243ba55e6bb9dc2c25b82e92e8e54effb81b3ec07a5fdb63d8",
+        "changelogUrl": null,
+        "notes": "New: a locator beacon (Delete, or Menu \u002B D-pad left), sounds for nearby objects you can interact with or reach with the Hook Slinger, and spoken prompts for gathering, carving and picking things up. These have not been tested in the game yet. Fixed and tested: the aim guide for an empty Slinger in the opening chase, which now also says the button to press. The manual is README.md in reframework\\plugins\\managed\\MHWildsAccess in the game folder. When you report a problem, include re2_framework_log.txt from the game folder.",
+        "compatibility": null,
+        "patreon": {
+          "campaignId": "15756779",
+          "tierIds": [
+            "28211567",
+            "28211588",
+            "28211607",
+            "28211634"
+          ],
+          "postId": null,
+          "attachmentFileName": null,
+          "serverUrl": "https://downloads.accessibilitymods.com/patron/0b349b4bb632e99f2a9908a1bc537b6e"
         }
       }
     ]
