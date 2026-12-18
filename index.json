@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-17T00:31:20.0600945Z",
+  "generatedAt": "2026-12-18T00:07:55.4344230Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -204,6 +204,70 @@
       },
       "defaultPostInstall": null,
       "defaultPostUninstall": null
+    },
+    {
+      "gameId": "grey-hack",
+      "displayName": "Grey Hack",
+      "modName": "GreyHaccess",
+      "description": "Early test version. Screen reader accessibility for Grey Hack on Windows (Steam), with speech and braille through Prism. Covers the desktop and its windows, files, the terminal with automatic reading of new output, the editors, Mail, the Browser with shops, the bank and router pages, security and traffic cameras, the network and LAN maps, LAN Configuration, Company Admin, records, trace warnings from Admin Monitor, the tutorial and the Manual. MelonLoader 0.7.3 is installed for you if the game does not have it yet. Press F1 in the game to hear the desktop keys and Shift\u002BF1 for the current window. The full manual is README.md in the GreyHaccess folder in the game folder.",
+      "steamAppId": "605230",
+      "linuxSteamAppId": null,
+      "exeName": "Grey Hack.exe",
+      "linuxExeName": null,
+      "probeRules": [
+        {
+          "type": "fileExists",
+          "relativePath": "Grey Hack.exe"
+        },
+        {
+          "type": "folderExists",
+          "relativePath": "Grey Hack_Data"
+        }
+      ],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [
+        {
+          "id": "melonloader",
+          "type": "framework",
+          "targetPlatforms": [
+            "windows"
+          ],
+          "minVersion": "0.7.3",
+          "check": {
+            "registryKey": null,
+            "registryValue": null,
+            "registryHive": null,
+            "registryView": null,
+            "filePath": "version.dll"
+          },
+          "fix": {
+            "downloadUrl": "https://github.com/LavaGang/MelonLoader/releases/download/v0.7.3/MelonLoader.x64.zip",
+            "bundledPath": null,
+            "autoInstall": {
+              "kind": "extractZip",
+              "targetDir": ".",
+              "blocklist": [],
+              "sha256": "5b2b2f3d1cd42b59ec886c5bdc2663edae87a0097a4f4a8f58c0965a99dda416"
+            },
+            "xlm": null
+          },
+          "required": true,
+          "isGameInstaller": false,
+          "versionDiscovery": null
+        }
+      ],
+      "tags": [
+        "screen-reader",
+        "multiplayer"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
     }
   ],
   "releasesByGameId": {
@@ -316,6 +380,22 @@
           "attachmentFileName": null,
           "serverUrl": "https://downloads.accessibilitymods.com/patron/0b349b4bb632e99f2a9908a1bc537b6e"
         }
+      }
+    ],
+    "grey-hack": [
+      {
+        "gameId": "grey-hack",
+        "pluginId": "zersiax",
+        "version": "1.3.0",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/zersiax/GreyHaccess/releases/download/v1.3.0/GreyHaccess-v1.3.0-amm.zip",
+        "sha256": "18320fc81bb309dcbb991780f1ec049fc3b1d39e8bccdd2e49956291552ef710",
+        "changelogUrl": "https://github.com/zersiax/GreyHaccess/releases/tag/v1.3.0",
+        "notes": "First public beta. The early tutorial was played with NVDA. Security and traffic cameras, LAN Configuration, Company Admin, router pages, records and Admin Monitor have passed automated checks, but not yet live play. Report problems at https://github.com/zersiax/GreyHaccess/issues.",
+        "compatibility": null,
+        "patreon": null
       }
     ]
   },
