@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-19T17:00:49.1333990Z",
+  "generatedAt": "2026-12-22T21:27:05.7608038Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -71,11 +71,11 @@
       "gameId": "fire-emblem-fortunes-weave",
       "displayName": "Fire Emblem: Fortune\u0027s Weave",
       "modName": "FortunesWeaveAccess",
-      "description": "Speech and braille support for the Windows recompilation. Select the folder containing fefw-launcher.exe. After installation, run FortunesWeaveSetup/Setup.cmd with your decrypted game dump for update 131072. Start fefw.exe for subsequent play.",
+      "description": "Speech and braille support for the PC recompilation, on Windows and on Linux, including the Steam Deck. Select the folder containing fefw-launcher.exe on Windows, or fefw-launcher.AppImage on Linux. After installation, run FortunesWeaveSetup/Setup.cmd on Windows, or bash FortunesWeaveSetup/setup.sh on Linux, with your decrypted game dump for update 131072. Then start fefw.exe on Windows, or FortunesWeaveAccess.sh on Linux.",
       "steamAppId": null,
       "linuxSteamAppId": null,
       "exeName": "fefw-launcher.exe",
-      "linuxExeName": null,
+      "linuxExeName": "fefw-launcher.AppImage",
       "probeRules": [],
       "linuxProbeRules": [],
       "registryProbe": null,
@@ -311,6 +311,35 @@
           "postId": null,
           "attachmentFileName": null,
           "serverUrl": "https://downloads.accessibilitymods.com/patron/72a59fad4426268ee9eb0acc711e7320"
+        }
+      },
+      {
+        "gameId": "fire-emblem-fortunes-weave",
+        "pluginId": "zersiax",
+        "version": "0.2.1",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": {
+          "targetPlatform": "linux",
+          "packageUrl": "https://downloads.accessibilitymods.com/patron/6d8d6f66947cf5a71876b15ef8508fbe",
+          "sha256": "2e5ce630d434d0fc5de2578467488c718c584426a4e2f121900f7b2f94c95b91"
+        },
+        "packageUrl": null,
+        "sha256": "b383be7d6d2d08e3b1c2d21b66324b6298f0088480faf9f978b91f21122cd617",
+        "changelogUrl": null,
+        "notes": "Windows: after installing, run FortunesWeaveSetup/Setup.cmd and enter the path to your own decrypted game dump for update 131072. Start your screen reader before setup finishes. Linux and Steam Deck: choose the folder with fefw-launcher.AppImage, then in a terminal in that folder run bash FortunesWeaveSetup/setup.sh with your dump. To play, start FortunesWeaveAccess.sh in the game folder, or answer y in setup to add the game to Steam. On Linux the mod speaks through Orca 49 or newer, or Linda. Linux support is new: if something does not work, report it with fefw.log from the game folder.",
+        "compatibility": null,
+        "patreon": {
+          "campaignId": "15756779",
+          "tierIds": [
+            "28211567",
+            "28211588",
+            "28211607",
+            "28211634"
+          ],
+          "postId": null,
+          "attachmentFileName": null,
+          "serverUrl": "https://downloads.accessibilitymods.com/patron/89785ee7d55164f76ca211fc43725c67"
         }
       }
     ],
