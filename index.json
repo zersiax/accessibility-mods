@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-23T01:11:30.4922768Z",
+  "generatedAt": "2026-12-24T15:39:18.2479803Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -125,7 +125,6 @@
         "what": "Installs BepInEx for Cult of the Lamb (BepInExPack_CultOfTheLamb 5.4.2101, from Thunderstore) if the game does not have it yet. If the right BepInEx is already there, it changes nothing.",
         "why": "CultAccess needs the Cult of the Lamb build of BepInEx; with the generic BepInEx it loads but stays silent. That pack keeps its files in a subfolder of its zip, which the manager\u0027s own BepInEx install cannot unpack. The download is checked against a fixed SHA-256 before anything is changed.",
         "modifies": "In the game folder: winhttp.dll, doorstop_config.ini, .doorstop_version, doorstop_libs, run_bepinex.sh, BepInEx\\core and BepInEx\\config\\BepInEx.cfg. An existing BepInEx is moved aside first and put back if the install fails. BepInEx\\plugins and other mods are not touched.",
-        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": true
@@ -199,7 +198,6 @@
         "what": "Installs the mod loader REFramework (nightly build 01433 with C# plugin support, from its official GitHub release) if the game does not have exactly that build. If it is already there, nothing is changed.",
         "why": "MHWildsAccess needs the exact REFramework build it was tested with. The manager\u0027s own loader install only checks whether a file exists, so it would accept a different build. The downloads are checked against fixed SHA-256 values before anything is changed.",
         "modifies": "In the game folder: dinput8.dll, reframework_revision.txt and REFramework\u0027s files in the reframework folder. A different dinput8.dll is kept as dinput8.dll.mhwildsaccess-backup. If copying fails, the previous files are put back. Other mods\u0027 files are not removed. REFramework stays installed if you uninstall MHWildsAccess.",
-        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": true
@@ -302,6 +300,49 @@
       ],
       "defaultPreInstall": null,
       "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "caves-of-qud",
+      "displayName": "Caves of Qud",
+      "modName": "Qud Access",
+      "description": "Screen reader accessibility for Caves of Qud on Windows (Steam), with speech and braille through Prism. Reads the title menu, character creation, menus and popups, the message log, conversations, trading, Sifrah games and the tutorial. A Page Up and Page Down locator finds creatures, items, doors, stairs and places, with guidance and autowalk to them, on the local map and the world map. Aiming, throwing and firing describe the target, range and cover. Footstep and wall sounds play as you walk. After installing, the manager runs a small script that turns on the game\u0027s Allow scripting mods option, which the mod needs. Press F1 in the game for help, which has a Qud Access topic. The full manual is README.md in the CoQ_Data\\StreamingAssets\\Mods\\QudAccess folder in the game folder. On Linux, use setup.sh from the GitHub release with the native Linux version of the game.",
+      "steamAppId": "333640",
+      "linuxSteamAppId": null,
+      "exeName": "CoQ.exe",
+      "linuxExeName": null,
+      "probeRules": [
+        {
+          "type": "fileExists",
+          "relativePath": "CoQ.exe"
+        },
+        {
+          "type": "folderExists",
+          "relativePath": "CoQ_Data"
+        }
+      ],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": {
+        "executable": "files/scripts/Enable-ScriptingMods.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Turns on Caves of Qud\u0027s Enable mods and Allow scripting mods options and keeps every other option.",
+        "why": "Caves of Qud runs a mod that contains scripts, such as Qud Access, only while Allow scripting mods is on, and without speech a blind player can\u0027t reach that option.",
+        "modifies": "PlayerOptions.json in AppData\\LocalLow\\Freehold Games\\CavesOfQud\\Local. The first time, the previous file is kept beside it as PlayerOptions.json.before-qudaccess.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": true
+      },
       "defaultPostUninstall": null
     }
   ],
@@ -520,6 +561,22 @@
         "sha256": "37a38040e1e3aca1c4a727c014c65f15a5e29a49b7f3635983124b1fd66ced28",
         "changelogUrl": "https://github.com/zersiax/AccessDood/releases/tag/v0.1.0",
         "notes": "First public release. Reads menus, dialogue, shops and battles, with guided walking in the hub and an explorer for attack areas. Some screens are not covered yet; press T there to read all the text. Linux support is experimental: the mod loads and speaks under Proton\u0027s Wine in tests, but has not been tried with the full game and the real Orca. Report problems at https://github.com/zersiax/AccessDood/issues.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "caves-of-qud": [
+      {
+        "gameId": "caves-of-qud",
+        "pluginId": "zersiax",
+        "version": "0.7.5",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/zersiax/occular-mutation/releases/download/v0.7.5/QudAccess-v0.7.5-amm.zip",
+        "sha256": "bf7ee80ddfbc3301b89cd6c52ef14d266604da8074557469a4f510c6e1247e2d",
+        "changelogUrl": "https://github.com/zersiax/occular-mutation/releases/tag/v0.7.5",
+        "notes": "First public beta. Reads menus, messages, character creation, trading, Sifrah games and the tutorial, with a Page Up and Page Down locator, guidance and autowalk, aiming descriptions and footstep sounds. Developed and tested with NVDA. After installing, allow the script that turns on Allow scripting mods, or the mod won\u0027t run. This package is for Windows; on Linux, use setup.sh from the GitHub release. Report problems at https://github.com/zersiax/occular-mutation/issues.",
         "compatibility": null,
         "patreon": null
       }
