@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-24T15:39:18.2479803Z",
+  "generatedAt": "2026-12-24T23:27:28.1245549Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -305,8 +305,8 @@
     {
       "gameId": "caves-of-qud",
       "displayName": "Caves of Qud",
-      "modName": "Qud Access",
-      "description": "Screen reader accessibility for Caves of Qud on Windows (Steam), with speech and braille through Prism. Reads the title menu, character creation, menus and popups, the message log, conversations, trading, Sifrah games and the tutorial. A Page Up and Page Down locator finds creatures, items, doors, stairs and places, with guidance and autowalk to them, on the local map and the world map. Aiming, throwing and firing describe the target, range and cover. Footstep and wall sounds play as you walk. After installing, the manager runs a small script that turns on the game\u0027s Allow scripting mods option, which the mod needs. Press F1 in the game for help, which has a Qud Access topic. The full manual is README.md in the CoQ_Data\\StreamingAssets\\Mods\\QudAccess folder in the game folder. On Linux, use setup.sh from the GitHub release with the native Linux version of the game.",
+      "modName": "Occular Mutation",
+      "description": "Screen reader accessibility for Caves of Qud on Windows (Steam), with speech and braille through Prism. Reads the title menu, character creation, menus and popups, the message log, conversations, trading, Sifrah games and the tutorial. A Page Up and Page Down locator finds creatures, items, doors, stairs and places, with guidance and autowalk to them, on the local map and the world map. Aiming, throwing and firing describe the target, range and cover. Footstep and wall sounds play as you walk. After installing, the manager runs a small script that turns on the game\u0027s Allow scripting mods option, which the mod needs. Press F1 in the game for help, which has an Occular Mutation topic. Formerly called Qud Access; updating removes the old QudAccess folder. The full manual is README.md in the CoQ_Data\\StreamingAssets\\Mods\\OccularMutation folder in the game folder. On Linux, use setup.sh from the GitHub release with the native Linux version of the game.",
       "steamAppId": "333640",
       "linuxSteamAppId": null,
       "exeName": "CoQ.exe",
@@ -336,9 +336,9 @@
         "executable": "files/scripts/Enable-ScriptingMods.ps1",
         "needsAdmin": false,
         "failureFatal": true,
-        "what": "Turns on Caves of Qud\u0027s Enable mods and Allow scripting mods options and keeps every other option.",
-        "why": "Caves of Qud runs a mod that contains scripts, such as Qud Access, only while Allow scripting mods is on, and without speech a blind player can\u0027t reach that option.",
-        "modifies": "PlayerOptions.json in AppData\\LocalLow\\Freehold Games\\CavesOfQud\\Local. The first time, the previous file is kept beside it as PlayerOptions.json.before-qudaccess.",
+        "what": "Turns on Caves of Qud\u0027s Enable mods and Allow scripting mods options and keeps every other option. If the game folder still has the mod under its former name, Qud Access, it removes that copy.",
+        "why": "Caves of Qud runs a mod that contains scripts, such as Occular Mutation, only while Allow scripting mods is on, and without speech a blind player can\u0027t reach that option. A leftover Qud Access copy would load as a second mod and speak everything twice.",
+        "modifies": "PlayerOptions.json in AppData\\LocalLow\\Freehold Games\\CavesOfQud\\Local. The first time, the previous file is kept beside it as PlayerOptions.json.before-occularmutation. Removes the CoQ_Data\\StreamingAssets\\Mods\\QudAccess folder from the game folder when its manifest names the Qud Access ID.",
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": true
@@ -577,6 +577,20 @@
         "sha256": "bf7ee80ddfbc3301b89cd6c52ef14d266604da8074557469a4f510c6e1247e2d",
         "changelogUrl": "https://github.com/zersiax/occular-mutation/releases/tag/v0.7.5",
         "notes": "First public beta. Reads menus, messages, character creation, trading, Sifrah games and the tutorial, with a Page Up and Page Down locator, guidance and autowalk, aiming descriptions and footstep sounds. Developed and tested with NVDA. After installing, allow the script that turns on Allow scripting mods, or the mod won\u0027t run. This package is for Windows; on Linux, use setup.sh from the GitHub release. Report problems at https://github.com/zersiax/occular-mutation/issues.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "caves-of-qud",
+        "pluginId": "zersiax",
+        "version": "0.7.6",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/zersiax/occular-mutation/releases/download/v0.7.6/OccularMutation-v0.7.6-amm.zip",
+        "sha256": "9d0227e20c0ac174de8cb609ffb00a21fb582c32159a149f7be9645d75c23142",
+        "changelogUrl": "https://github.com/zersiax/occular-mutation/releases/tag/v0.7.6",
+        "notes": "Renamed from Qud Access; updating removes the old QudAccess folder, and saves load as before. Reads menus, messages, character creation, trading, Sifrah games and the tutorial, with a Page Up and Page Down locator, guidance and autowalk, aiming descriptions and footstep sounds. Developed and tested with NVDA. After installing, allow the script that turns on Allow scripting mods, or the mod won\u0027t run. This package is for Windows; on Linux, use setup.sh from the GitHub release. Report problems at https://github.com/zersiax/occular-mutation/issues.",
         "compatibility": null,
         "patreon": null
       }
