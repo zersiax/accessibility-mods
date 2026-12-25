@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-24T23:27:28.1245549Z",
+  "generatedAt": "2026-12-25T02:49:44.5685321Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -561,6 +561,24 @@
         "sha256": "37a38040e1e3aca1c4a727c014c65f15a5e29a49b7f3635983124b1fd66ced28",
         "changelogUrl": "https://github.com/zersiax/AccessDood/releases/tag/v0.1.0",
         "notes": "First public release. Reads menus, dialogue, shops and battles, with guided walking in the hub and an explorer for attack areas. Some screens are not covered yet; press T there to read all the text. Linux support is experimental: the mod loads and speaks under Proton\u0027s Wine in tests, but has not been tried with the full game and the real Orca. Report problems at https://github.com/zersiax/AccessDood/issues.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "disgaea-5-complete",
+        "pluginId": "zersiax",
+        "version": "0.1.1",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/zersiax/AccessDood/releases/download/v0.1.1/AccessDood-v0.1.1-amm-linux.zip",
+          "sha256": "17d64a626494df8440be3486077b43341fd20d146ca3c449bfad58351dd664d8"
+        },
+        "packageUrl": "https://github.com/zersiax/AccessDood/releases/download/v0.1.1/AccessDood-v0.1.1-amm-windows.zip",
+        "sha256": "44838c05e92f21651863dd4530e8ab907a7bbae617faab509c51883ca21575c8",
+        "changelogUrl": "https://github.com/zersiax/AccessDood/releases/tag/v0.1.1",
+        "notes": "Battles tell you much more: who hit whom and with what, misses, ailments and poison, with F1 to hear it again. Z and X go through allies and enemies nearest first, also while choosing a target. Units are read with their tile and HP, and towers with their size and order. Number pickers in shops are read, and F12 gives item details in more places. Switching targets with Z and X in a normal attack has not been tried in the full game yet, so listen to who is targeted before you confirm. Some screens are not covered yet; press T there to read all the text. Linux support is experimental and has not been tried with the full game and the real Orca. Report problems at https://github.com/zersiax/AccessDood/issues.",
         "compatibility": null,
         "patreon": null
       }
