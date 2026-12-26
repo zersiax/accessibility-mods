@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-26T13:05:11.1050138Z",
+  "generatedAt": "2026-12-26T16:26:18.0707674Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -615,6 +615,24 @@
         "sha256": "44838c05e92f21651863dd4530e8ab907a7bbae617faab509c51883ca21575c8",
         "changelogUrl": "https://github.com/zersiax/AccessDood/releases/tag/v0.1.1",
         "notes": "Battles tell you much more: who hit whom and with what, misses, ailments and poison, with F1 to hear it again. Z and X go through allies and enemies nearest first, also while choosing a target. Units are read with their tile and HP, and towers with their size and order. Number pickers in shops are read, and F12 gives item details in more places. Switching targets with Z and X in a normal attack has not been tried in the full game yet, so listen to who is targeted before you confirm. Some screens are not covered yet; press T there to read all the text. Linux support is experimental and has not been tried with the full game and the real Orca. Report problems at https://github.com/zersiax/AccessDood/issues.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "disgaea-5-complete",
+        "pluginId": "zersiax",
+        "version": "0.1.2",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/zersiax/AccessDood/releases/download/v0.1.2/AccessDood-v0.1.2-amm-linux.zip",
+          "sha256": "8223bb35f9ad910eb522878d378cf065a965ece3877f157e056b88334cf3488e"
+        },
+        "packageUrl": "https://github.com/zersiax/AccessDood/releases/download/v0.1.2/AccessDood-v0.1.2-amm-windows.zip",
+        "sha256": "6c8e6e5ebe8a4ec02d637312d310de6542bc8ed5ebd41ef1459913a28ae92244",
+        "changelogUrl": "https://github.com/zersiax/AccessDood/releases/tag/v0.1.2",
+        "notes": "Walking guidance now follows the camera, so it no longer names the wrong keys after you turn it, and it asks for fewer jumps. The mod does much less work per frame, which should make the game run smoother. Settings read the real choices, moving onto an ally says that it forms a tower, skills no longer say Out of range on tiles that work, and the Equipment screen is read in battle. The Equipment screen in battle, the new skill range messages and the smoother speed have not been tried in the full game yet. Some screens are not covered yet; press T there to read all the text. Linux support is experimental and has not been tried with the full game and the real Orca. Report problems at https://github.com/zersiax/AccessDood/issues.",
         "compatibility": null,
         "patreon": null
       }
