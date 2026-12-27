@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-27T15:52:50.8185314Z",
+  "generatedAt": "2026-12-27T15:53:13.9749159Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -71,7 +71,7 @@
       "gameId": "fire-emblem-fortunes-weave",
       "displayName": "Fire Emblem: Fortune\u0027s Weave",
       "modName": "FortunesWeaveAccess",
-      "description": "Speech and braille support for the PC recompilation, on Windows and on Linux, including the Steam Deck. Select the folder containing fefw-launcher.exe on Windows, or fefw-launcher.AppImage on Linux. After installation, run FortunesWeaveSetup/Setup.cmd on Windows, or bash FortunesWeaveSetup/setup.sh on Linux, with your decrypted game dump for update 131072. Then start fefw.exe on Windows, or FortunesWeaveAccess.sh on Linux.",
+      "description": "Speech and braille support for the PC recompilation, on Windows and on Linux, including the Steam Deck. Select the folder containing fefw-launcher.exe on Windows, or fefw-launcher.AppImage on Linux. On Windows the manager then runs the mod\u0027s setup, which builds the mod for your game, also after each update; if its output says so, run FortunesWeaveSetup/Setup.cmd once with your decrypted game dump for update 131072. On Linux, run bash FortunesWeaveSetup/setup.sh in that folder with your dump after installing and after each update. Then start fefw.exe on Windows, or FortunesWeaveAccess.sh on Linux.",
       "steamAppId": null,
       "linuxSteamAppId": null,
       "exeName": "fefw-launcher.exe",
@@ -478,7 +478,11 @@
         "version": "0.2.5",
         "channel": "beta",
         "targetPlatform": null,
-        "linuxPackage": null,
+        "linuxPackage": {
+          "targetPlatform": "linux",
+          "packageUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/download/v0.2.5/FortunesWeaveAccess-0.2.5-amm-linux.zip",
+          "sha256": "0cc0b865225c5556975c846790a9a599ae4abb10d6cfea483c36011bf5ecb53b"
+        },
         "packageUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/download/v0.2.5/FortunesWeaveAccess-0.2.5-amm.zip",
         "sha256": "66f871c35cbac8929614794df2f8ccb476a301005120697889d6832484e6a9e2",
         "changelogUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/tag/v0.2.5",
