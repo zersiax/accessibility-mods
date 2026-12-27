@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-27T14:25:24.5864928Z",
+  "generatedAt": "2026-12-27T15:52:50.8185314Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -469,6 +469,20 @@
         "sha256": "0c4314d36a55bd404730c14eb3e8c9ea0e3621df048bc092a3df1dcce0c610bb",
         "changelogUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/tag/v0.2.4",
         "notes": "Windows: after installing, run FortunesWeaveSetup/Setup.cmd and enter the path to your own decrypted game dump for update 131072. Start your screen reader before setup finishes. Linux and Steam Deck: choose the folder with fefw-launcher.AppImage, then in a terminal in that folder run bash FortunesWeaveSetup/setup.sh with your dump. To play, start FortunesWeaveAccess.sh in the game folder, or answer y in setup to add the game to Steam. On Linux the mod speaks through Orca 49 or newer, or Linda. Linux support is new: if something does not work, report it with fefw.log from the game folder.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "fire-emblem-fortunes-weave",
+        "pluginId": "zersiax",
+        "version": "0.2.5",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/download/v0.2.5/FortunesWeaveAccess-0.2.5-amm.zip",
+        "sha256": "66f871c35cbac8929614794df2f8ccb476a301005120697889d6832484e6a9e2",
+        "changelogUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/tag/v0.2.5",
+        "notes": "Windows: the mod manager asks whether it may run the mod\u0027s setup script, which builds the mod for your game, also after each update. If its output says so, run FortunesWeaveSetup/Setup.cmd once and enter the path to your own decrypted game dump for update 131072. Start your screen reader before setup finishes. Linux and Steam Deck: choose the folder with fefw-launcher.AppImage, then in a terminal in that folder run bash FortunesWeaveSetup/setup.sh with your dump, after installing and after each update. To play, start FortunesWeaveAccess.sh in the game folder, or answer y in setup to add the game to Steam. On Linux the mod speaks through Orca 49 or newer, or Linda. Linux support is new: if something does not work, report it with fefw.log from the game folder.",
         "compatibility": null,
         "patreon": null
       }
