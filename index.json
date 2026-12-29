@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-28T17:02:34.1200079Z",
+  "generatedAt": "2026-12-29T03:20:43.6781595Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -723,6 +723,24 @@
         "sha256": "6bed3913abba5569df4cbdd63f9db9ccd5a8e86816de73b046c5eb7d1af59a02",
         "changelogUrl": "https://github.com/zersiax/AccessDood/releases/tag/v0.1.5",
         "notes": "Item World battles are now read like any other, with Z, X, F11 and G, and so is the rest area between floors. In battle, G describes the Geo Panels and Geo Symbols on the map. You hear the Bonus Gauge go up, weapon mastery and skills levelling, and why a skill can\u0027t reach a tile. Much of this has not been tried in the full game yet, and the Chara World not at all, so please report anything that sounds wrong. Some screens are not covered yet; press T there to read all the text. Linux support is experimental and has not been tried with the full game and the real Orca. Report problems at https://github.com/zersiax/AccessDood/issues.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "disgaea-5-complete",
+        "pluginId": "zersiax",
+        "version": "0.1.6",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/zersiax/AccessDood/releases/download/v0.1.6/AccessDood-v0.1.6-amm-linux.zip",
+          "sha256": "72cac290c1b0bcc750449dd857ea41c1532f6b7324125876f82bd9021d73f6bc"
+        },
+        "packageUrl": "https://github.com/zersiax/AccessDood/releases/download/v0.1.6/AccessDood-v0.1.6-amm-windows.zip",
+        "sha256": "f82da12e03e46d47c1851ef47baf362e3eed2c7422167a0a73338241b4dd72d5",
+        "changelogUrl": "https://github.com/zersiax/AccessDood/releases/tag/v0.1.6",
+        "notes": "The Attack command now names the weapon, and J switches to the sub weapon. Every target of a normal attack is read as you go through them, and Z and X no longer say that the target hasn\u0027t changed when it has. You also hear aptitudes going up, how close a class is to its next rank, and the level of the item you are in during the Item World. These changes have not been tried in the full game yet, and the Chara World not at all, so please report anything that sounds wrong. Some screens are not covered yet; press T there to read all the text. Linux support is experimental and has not been tried with the full game and the real Orca. Report problems at https://github.com/zersiax/AccessDood/issues.",
         "compatibility": null,
         "patreon": null
       }
