@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-29T19:12:04.3072104Z",
+  "generatedAt": "2026-12-30T01:57:22.8717334Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -759,6 +759,24 @@
         "sha256": "f82da12e03e46d47c1851ef47baf362e3eed2c7422167a0a73338241b4dd72d5",
         "changelogUrl": "https://github.com/zersiax/AccessDood/releases/tag/v0.1.6",
         "notes": "The Attack command now names the weapon, and J switches to the sub weapon. Every target of a normal attack is read as you go through them, and Z and X no longer say that the target hasn\u0027t changed when it has. You also hear aptitudes going up, how close a class is to its next rank, and the level of the item you are in during the Item World. These changes have not been tried in the full game yet, and the Chara World not at all, so please report anything that sounds wrong. Some screens are not covered yet; press T there to read all the text. Linux support is experimental and has not been tried with the full game and the real Orca. Report problems at https://github.com/zersiax/AccessDood/issues.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "disgaea-5-complete",
+        "pluginId": "zersiax",
+        "version": "1.0.0",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/zersiax/AccessDood/releases/download/v1.0.0/AccessDood-v1.0.0-amm-linux.zip",
+          "sha256": "2d6719a1fdf2fce3af7b84ef9c274169f1068578aaa214572a0ce717cdffbf43"
+        },
+        "packageUrl": "https://github.com/zersiax/AccessDood/releases/download/v1.0.0/AccessDood-v1.0.0-amm-windows.zip",
+        "sha256": "5ec85a5a79b621ab5356954af5197606abb25686e44f794ac92ea90255fd9679",
+        "changelogUrl": "https://github.com/zersiax/AccessDood/releases/tag/v1.0.0",
+        "notes": "New: descriptions of what things look like. F12 on a character ends with their appearance, V describes the place you are in or the stage you are choosing, and Shift\u002BV turns on descriptions of special skills, read while the attack plays. The Reincarnation menu is read, F11 also finds people and things to look at in the hub, and the mod\u0027s keys only work while the game\u0027s window is active. The Reincarnation menu, the Chara World, the Innocent Town and the Innocent Farm have had little or no testing in the game, so please report anything that sounds wrong. Some screens are not covered yet; press T there to read all the text. Linux support is experimental and not yet confirmed with the full game. Report problems at https://github.com/zersiax/AccessDood/issues.",
         "compatibility": null,
         "patreon": null
       }
