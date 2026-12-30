@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-30T02:07:10.5957795Z",
+  "generatedAt": "2026-12-30T15:29:15.3171969Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -593,6 +593,20 @@
           "attachmentFileName": null,
           "serverUrl": "https://downloads.accessibilitymods.com/patron/0b349b4bb632e99f2a9908a1bc537b6e"
         }
+      },
+      {
+        "gameId": "monster-hunter-wilds",
+        "pluginId": "zersiax",
+        "version": "0.1.2",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/zersiax/MHWildsAccess/releases/download/v0.1.2/MHWildsAccess-v0.1.2-amm.zip",
+        "sha256": "f70beb6d04f31f1da7aaa9547dc34e5ea95561c399c28ee0a788d9b0e056737f",
+        "changelogUrl": "https://github.com/zersiax/MHWildsAccess/releases/tag/v0.1.2",
+        "notes": "First free version, open to everyone. New since 0.1.1: the range cue also plays while you ride your Seikret. Not tested in the game yet: the range cue while riding, spoken prompts for objects with their button, and usable creatures in the locator. Manual: https://github.com/zersiax/MHWildsAccess#readme. When you report a problem, include re2_framework_log.txt from the game folder.",
+        "compatibility": null,
+        "patreon": null
       }
     ],
     "grey-hack": [
