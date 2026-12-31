@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-30T15:29:15.3171969Z",
+  "generatedAt": "2026-12-31T02:08:24.2909269Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -839,6 +839,20 @@
         "sha256": "9d0227e20c0ac174de8cb609ffb00a21fb582c32159a149f7be9645d75c23142",
         "changelogUrl": "https://github.com/zersiax/occular-mutation/releases/tag/v0.7.6",
         "notes": "Renamed from Qud Access; updating removes the old QudAccess folder, and saves load as before. Reads menus, messages, character creation, trading, Sifrah games and the tutorial, with a Page Up and Page Down locator, guidance and autowalk, aiming descriptions and footstep sounds. Developed and tested with NVDA. After installing, allow the script that turns on Allow scripting mods, or the mod won\u0027t run. This package is for Windows; on Linux, use setup.sh from the GitHub release. Report problems at https://github.com/zersiax/occular-mutation/issues.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "caves-of-qud",
+        "pluginId": "zersiax",
+        "version": "0.7.7",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/zersiax/occular-mutation/releases/download/v0.7.7/OccularMutation-v0.7.7-amm.zip",
+        "sha256": "67fb9358d3f6b8f9d1bc5e8a50d6ad2985434e4c12bdd25d7de92e15de8e104f",
+        "changelogUrl": "https://github.com/zersiax/occular-mutation/releases/tag/v0.7.7",
+        "notes": "Now also works on the game\u0027s diaspora beta branch, version 2.0.213, and describes your surroundings as you walk. Reads menus, messages, character creation, trading and the tutorial, with a Page Up and Page Down locator, guidance and autowalk, aiming descriptions and footstep sounds. Developed and tested with NVDA. After installing, allow the script that turns on Allow scripting mods, or the mod won\u0027t run. This package is for Windows; on Linux, use setup.sh from the GitHub release. Report problems at https://github.com/zersiax/occular-mutation/issues.",
         "compatibility": null,
         "patreon": null
       }
