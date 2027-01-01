@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2026-12-31T21:19:18.1321811Z",
+  "generatedAt": "2027-01-01T01:53:41.832622Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -540,7 +540,7 @@
         "packageUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/download/v0.2.8/FortunesWeaveAccess-0.2.8-amm.zip",
         "sha256": "e6aa8b5d6b4ed733c1b19b3dac74583f4ab014000b78864d7b1dbd0badda6a45",
         "changelogUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/tag/v0.2.8",
-        "notes": "Windows: the mod manager asks whether it may run the mod\u0027s setup script, which builds the mod for your game, also after each update. If its output says so, run FortunesWeaveSetup/Setup.cmd once and enter the path to your own decrypted game dump for update 131072. Start your screen reader before setup finishes. Linux and Steam Deck: choose the folder with fefw-launcher.AppImage, then in a terminal in that folder run bash FortunesWeaveSetup/setup.sh with your dump, after installing and after each update. To play, start FortunesWeaveAccess.sh in the game folder, or answer y in setup to add the game to Steam. On Linux the mod speaks through Orca 49 or newer, or Linda. Linux support is new: if something does not work, report it with fefw.log from the game folder.",
+        "notes": "New in 0.2.8: In battle, Page Down also finds chests, braziers with their fire colors, levers and siege weapons. Third armies such as mummies are in the enemy list. You hear staggering-blow warnings, who can talk to whom, HP reserves, item drops, which enemies can reach a square, and barricade health. On the world map, you hear where Answerer\u0027s Cry found enemies, and Control\u002BPage Down has a list of enemy squads. Dungeon rest spots are listed. Fixed: there was no route from Lowtown to Ultand at the arena. Much of this has not been tried in full play yet, so please report anything that sounds wrong, with fefw.log from the game folder. After updating: on Windows, allow the setup script when the manager asks. On Linux and Steam Deck, run bash FortunesWeaveSetup/setup.sh in the game folder. First install: see the manual at https://github.com/zersiax/FortunesWeaveAccess-public#readme.",
         "compatibility": null,
         "patreon": null
       }
