@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2027-01-02T00:22:48.2811974Z",
+  "generatedAt": "2027-01-02T00:22:54.7888996Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -550,7 +550,11 @@
         "version": "0.2.9",
         "channel": "beta",
         "targetPlatform": null,
-        "linuxPackage": null,
+        "linuxPackage": {
+          "targetPlatform": "linux",
+          "packageUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/download/v0.2.9/FortunesWeaveAccess-0.2.9-amm-linux.zip",
+          "sha256": "8ba77c0082a317f7e9bb212297035d39d330c19ef69637d5d182558e6ce8f7e2"
+        },
         "packageUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/download/v0.2.9/FortunesWeaveAccess-0.2.9-amm.zip",
         "sha256": "580ceb122c37830a6cace5dc984ccc601efc08a926fdd654db448687acd187dd",
         "changelogUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/tag/v0.2.9",
