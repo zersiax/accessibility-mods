@@ -1,7 +1,7 @@
 {
   "pluginId": "zersiax",
   "repoVersion": "1",
-  "generatedAt": "2027-01-01T01:53:41.832622Z",
+  "generatedAt": "2027-01-02T00:22:48.2811974Z",
   "games": [
     {
       "gameId": "yugioh-duel-links",
@@ -541,6 +541,20 @@
         "sha256": "e6aa8b5d6b4ed733c1b19b3dac74583f4ab014000b78864d7b1dbd0badda6a45",
         "changelogUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/tag/v0.2.8",
         "notes": "New in 0.2.8: In battle, Page Down also finds chests, braziers with their fire colors, levers and siege weapons. Third armies such as mummies are in the enemy list. You hear staggering-blow warnings, who can talk to whom, HP reserves, item drops, which enemies can reach a square, and barricade health. On the world map, you hear where Answerer\u0027s Cry found enemies, and Control\u002BPage Down has a list of enemy squads. Dungeon rest spots are listed. Fixed: there was no route from Lowtown to Ultand at the arena. Much of this has not been tried in full play yet, so please report anything that sounds wrong, with fefw.log from the game folder. After updating: on Windows, allow the setup script when the manager asks. On Linux and Steam Deck, run bash FortunesWeaveSetup/setup.sh in the game folder. First install: see the manual at https://github.com/zersiax/FortunesWeaveAccess-public#readme.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "fire-emblem-fortunes-weave",
+        "pluginId": "zersiax",
+        "version": "0.2.9",
+        "channel": "beta",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/download/v0.2.9/FortunesWeaveAccess-0.2.9-amm.zip",
+        "sha256": "580ceb122c37830a6cace5dc984ccc601efc08a926fdd654db448687acd187dd",
+        "changelogUrl": "https://github.com/zersiax/FortunesWeaveAccess-public/releases/tag/v0.2.9",
+        "notes": "New in 0.2.9: The Adventure Journal now reads on every tab. Press R in town or on the world map to open it, and Q or E to change tabs. The Calendar reads each day with its events, how many turns away it is, your main quest\u0027s deadline and your reminders. Press R on a day to hear what its events do, and Tab to set or remove a reminder. The Adventure Guide, Renown Perks and main quests in the Quest List are read too. On battle maps, Page Down finds the squares where your units can escape and the squares you must defend, and you hear which units may use them. Not tried in play yet: escape squares on a real escape map, and calendar entries for training, the temple, the thermae, birthdays, side stories and festivals. Please report anything that sounds wrong, with fefw.log from the game folder. After updating: on Windows, allow the setup script when the manager asks. On Linux and Steam Deck, run bash FortunesWeaveSetup/setup.sh in the game folder. First install: see the manual at https://github.com/zersiax/FortunesWeaveAccess-public#readme.",
         "compatibility": null,
         "patreon": null
       }
